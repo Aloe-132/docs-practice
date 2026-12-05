@@ -34,15 +34,3 @@ The following documents are planned for later sessions.
 ## Tool choice
 
 I will write the guide in Markdown using GitHub's browser editor and preview so I can check formatting and keep a history of revisions. I will use the iPad's screenshot function to capture the Goodnotes controls and results that readers need to see. I will use ChatGPT for drafting and wording suggestions, then check accepted instructions against Goodnotes on the iPad.
-
-## Earlier practice
-
-- [GitHub repository tutorial backup](practice/github-repository-guide.md)
-- [Chapter 2 original guide](week2/作业1.md)
-- [Chapter 3 revised guide](week3/after.md)
-
-## Submission
-
-The project proposal is due before Session 5. The complete documentation and review package is due before Session 9 begins.
-
-Repository link: [Aloe-132/docs-practice](https://github.com/Aloe-132/docs-practice).
