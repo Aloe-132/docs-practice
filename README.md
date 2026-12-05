@@ -18,13 +18,17 @@ The complete proposal is in [week4/final project.md](week4/final%20project.md).
 
 The first core task is importing a lecture PDF.
 
+## Quick start
+
+Follow [Import a course PDF into Goodnotes on iPad](week5/quick-start.md) to complete the first core task.
+
 ## Document plan
 
-The following documents are planned for later sessions.
+The quick start is available in `week5/`. The other documents are planned for later sessions.
 
-| Planned path | Purpose |
+| Path | Purpose |
 | --- | --- |
-| `week4/quick-start.md` | Import the sample PDF, with preparation and a result check. |
+| [week5/quick-start.md](week5/quick-start.md) | Import the sample PDF, with preparation and a result check. |
 | `week4/user-guide.md` | Cover all three tasks and recovery steps. |
 | `week4/faq.md` | Answer questions identified during review. |
 | `week4/assets/` | Store relevant iPad screenshots. |
@@ -34,3 +38,7 @@ The following documents are planned for later sessions.
 ## Tool choice
 
 I will write the guide in Markdown using GitHub's browser editor and preview so I can check formatting and keep a history of revisions. I will use the iPad's screenshot function to capture the Goodnotes controls and results that readers need to see. I will use ChatGPT for drafting and wording suggestions, then check accepted instructions against Goodnotes on the iPad.
+
+## Reference note
+
+I used the official Goodnotes article [Import files into Goodnotes](https://support.goodnotes.com/hc/en-us/articles/7353717816463-Import-files-into-Goodnotes) as the procedural reference for this guide. I adapted its import workflow for student readers by placing file preparation before the steps and adding a comparison with the original PDF.
