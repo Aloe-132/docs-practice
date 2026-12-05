@@ -52,13 +52,3 @@ I will write the guide in Markdown using GitHub's browser editor and preview so 
 A classmate will read the draft, identify the intended reader, and suggest one specific improvement. For task testing, a reader will try the three tasks with the sample PDF, and the review report will record the expected result, observed result, and any revision.
 
 The checks will cover Markdown formatting, links and images, and completion of the Goodnotes tasks. The exported PDF will be opened in another viewer to inspect the pages and annotations. Screenshots, peer comments, and test outcomes will be collected during the later sessions.
-
-## Earlier practice
-
-The earlier GitHub repository tutorial is preserved at [practice/github-repository-guide.md](../practice/github-repository-guide.md). The [Chapter 2 original](../week2/作业1.md) and [Chapter 3 revision](../week3/after.md) are also available.
-
-## Submission plan
-
-The Session 4 submission consists of this proposal, the README document plan, the earlier tutorial backup, and the repository link. The quick start is planned for Session 5, the user guide and source files for Session 6, and the FAQ and peer review for Session 7. Session 8 will cover AI-assisted revision, task testing, and preparation of the final package, which is due before Session 9 begins.
-
-Repository: [Aloe-132/docs-practice](https://github.com/Aloe-132/docs-practice).
