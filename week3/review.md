@@ -34,15 +34,26 @@ The source is [the Chapter 2 guide](../week2/作业1.md). [before.md](before.md)
 
 ## Peer feedback
 
-**Status: Pending — no genuine classmate comment has been supplied.**
+Reviewed by ChatGPT/Codex on 12 December 2026. A classmate's response is still needed for the classroom peer-feedback requirement.
 
-Ask a classmate to read [after.md](after.md) without an explanation. Ask them to identify one place where the next action is unclear. Record their actual words; do not submit this template as completed feedback.
+### Feedback
 
-- Reviewer and date: [To be completed]
-- Actual comment: “At step __, I need to know __.”
-- Sentence revised in response: [To be completed after the comment]
-- Follow-up check and outcome: [To be completed]
+> At step 4, I need an example of a name to try if `docs-practice` is already taken. The instruction "enter a different name" leaves a first-time reader to invent an alternative. Give `docs-practice-2` as an example and put the condition before the action.
+
+### Revision
+
+Step 4 in [after.md](after.md) now reads:
+
+> If `docs-practice` already exists in your account, enter another unused name, such as `docs-practice-2`, in **Repository name**. Otherwise, enter `docs-practice`.
+
+The revision applies R4 by placing the condition first and gives readers a concrete alternative.
+
+### Follow-up check
+
+The revised text was compared with the feedback. It now includes an alternative name and explains when to use it. The example uses characters permitted by [GitHub's repository naming rules](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository). Availability of the example name depends on the reader's account and must be checked in the creation form.
+
+This follow-up was a text and documentation check.
 
 ## AI disclosure
 
-I used ChatGPT/Codex to help produce my Chapter 2 guide and this revision package. For this homework, it selected an excerpt, drafted the six-rule style guide, revised the instructions, recorded the changes, checked the existing repository through connected GitHub tools, and compared the workflow with GitHub Docs. The assistant also uploaded these files. AI review does not replace an independent browser test or genuine peer feedback; those activities are marked as pending above.
+I used ChatGPT/Codex to help produce my Chapter 2 guide and this revision package. For this homework, it selected an excerpt, drafted the six-rule style guide, revised the instructions, recorded the changes, checked the existing repository through connected GitHub tools, and compared the workflow with GitHub Docs. The assistant also uploaded these files. On 12 December 2026, I also used ChatGPT/Codex to review step 4 and clarify the alternative repository name. The feedback and follow-up check above record that AI review.
