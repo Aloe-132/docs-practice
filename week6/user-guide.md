@@ -1,6 +1,6 @@
 # User guide
 
-Use this guide to annotate and export a course PDF in Goodnotes on iPad. The instructions use English interface labels.
+Use this guide to annotate and export a course PDF in Goodnotes on iPad. The instructions use English interface labels. Chinese labels from the supplied export screenshot are included beside the corresponding controls.
 
 For the import procedure, follow the [quick start](../week5/quick-start.md).
 
@@ -17,6 +17,10 @@ Have your lecture PDF imported into Goodnotes. Use a PDF with selectable text fo
 3. Tap **Highlight** in the selection menu.
 4. Select the **Text Tool** from the toolbar.
 5. Tap a blank area beside the passage and type a short note, such as "Review this definition."
+
+   ![Goodnotes annotation toolbar above a handwritten page with pink highlights](assets/goodnotes-annotations.png)
+
+   The boxed T icon in the toolbar is the Text Tool used in step 4.
 6. Tap outside the text box, return to the library, and reopen the document.
 
 ### Check the result
@@ -38,9 +42,13 @@ This procedure uses a **Flattened** PDF for reading in other viewers. If you nee
 ### Steps
 
 1. Open the annotated document in Goodnotes.
-2. Tap the **Share** icon and choose **Export All**.
-3. Select **PDF** as the file format and **Flattened** as the PDF data format.
-4. Tap **Export**.
+2. Tap the **Share** icon and choose **Export All** (导出所有页面).
+3. Select **PDF** as the file format and **Flattened** (扁平) as the PDF data format.
+
+   ![Goodnotes Export All Pages dialog with PDF and Flattened selected and the Export button visible](assets/goodnotes-export-pdf.png)
+
+   The screenshot shows PDF selected, the Flattened label (扁平), and the blue Export button (导出).
+4. Tap **Export** (导出).
 5. In the iPad share sheet, select **Save to Files**.
 6. Choose a destination folder, name the file `course-notes-annotated.pdf`, and tap **Save**.
 7. Open the **Files** app, go to that folder, and open the saved PDF.
