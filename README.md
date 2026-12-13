@@ -18,26 +18,33 @@ The complete proposal is in [week4/final project.md](week4/final%20project.md).
 
 The first core task is importing a lecture PDF.
 
-## Quick start
+## Guides
 
-Follow [Import a course PDF into Goodnotes on iPad](week5/quick-start.md) to complete the first core task.
+- [Quick start: import a course PDF](week5/quick-start.md)
+- [User guide: annotate and export the PDF](week6/user-guide.md)
 
 ## Document plan
 
-The quick start is available in `week5/`. The other documents are planned for later sessions.
+The quick start is available in `week5/`, and the user guide is in `week6/`. Further documents are planned for later sessions.
 
 | Path | Purpose |
 | --- | --- |
 | [week5/quick-start.md](week5/quick-start.md) | Import the sample PDF, with preparation and a result check. |
-| `week4/user-guide.md` | Cover all three tasks and recovery steps. |
+| [week6/user-guide.md](week6/user-guide.md) | Highlight and add a note, then export the annotated PDF, with result checks and recovery steps. |
 | `week4/faq.md` | Answer questions identified during review. |
-| `week4/assets/` | Store relevant iPad screenshots. |
+| [week6/assets/](week6/assets/) | Store iPad screenshots used by the user guide. |
 | `week4/review-report.md` | Record peer feedback, review workflow, revisions, AI assistance, and test evidence. |
 | `week4/AGENTS.md` | Define the audience, terminology, and rules for AI-assisted editing. |
 
 ## Tool choice
 
 I will write the guide in Markdown using GitHub's browser editor and preview so I can check formatting and keep a history of revisions. I will use the iPad's screenshot function to capture the Goodnotes controls and results that readers need to see. I will use ChatGPT for drafting and wording suggestions, then check accepted instructions against Goodnotes on the iPad.
+
+## Saved revision
+
+The export result check was revised to identify the saved filename, compare the page count, and inspect the highlight and typed note. [View the saved change](https://github.com/Aloe-132/docs-practice/commit/8f81e008563bb811d843c359d5870a36356c2a08).
+
+Saved text and relative guide-link targets were checked in the repository. The first and last actions in Goodnotes still need to be checked on an iPad.
 
 ## Reference note
 
