@@ -47,7 +47,7 @@ This procedure uses a **Flattened** PDF for reading in other viewers. If you nee
 
 ### Check the result
 
-Open the saved PDF in Files and confirm that its pages are readable.
+In Files, open `course-notes-annotated.pdf` from the folder you chose. Confirm that its page count matches the Goodnotes document and that the first and last pages are present. On the page annotated in the previous task, confirm that both the highlight and the typed note are visible and readable.
 
 ### If you cannot find the export
 
