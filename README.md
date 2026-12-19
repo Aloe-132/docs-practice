@@ -22,16 +22,17 @@ The first core task is importing a lecture PDF.
 
 - [Quick start: import a course PDF](week5/quick-start.md)
 - [User guide: annotate and export the PDF](week6/user-guide.md)
+- [FAQ: file formats, PDF export, and synced notes](week7/faq.md)
 
 ## Document plan
 
-The quick start is available in `week5/`, and the user guide is in `week6/`. Further documents are planned for later sessions.
+The quick start is available in `week5/`, the user guide in `week6/`, and the FAQ in `week7/`. Further documents are planned for later sessions.
 
 | Path | Purpose |
 | --- | --- |
 | [week5/quick-start.md](week5/quick-start.md) | Import the sample PDF, with preparation and a result check. |
 | [week6/user-guide.md](week6/user-guide.md) | Highlight and add a note, then export the annotated PDF, with result checks and recovery steps. |
-| `week4/faq.md` | Answer questions identified during review. |
+| [week7/faq.md](week7/faq.md) | Answer three questions about importing, exporting, and locating notes using official Goodnotes help. |
 | [week6/assets/](week6/assets/) | Store iPad screenshots used by the user guide. |
 | `week4/review-report.md` | Record peer feedback, review workflow, revisions, AI assistance, and test evidence. |
 | `week4/AGENTS.md` | Define the audience, terminology, and rules for AI-assisted editing. |
